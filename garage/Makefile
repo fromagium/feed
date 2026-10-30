@@ -1,12 +1,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=garage
-PKG_VERSION:=2.4.1
+PKG_VERSION:=2.5.0
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://github.com/deuxfleurs-org/garage/archive/v$(PKG_VERSION)/
-PKG_HASH:=c1b7aa02c264cac2c1ac88a1c7d0cc6d3265ccd5e29832dee32b6b689addbaf9
+PKG_HASH:=0762ae57633c85d2106e3bb2f597a201b51f9cbef4cbe0fcfce7eb65238d9b01
 
 PKG_MAINTAINER:=Romain Isnel <ri@frmg.eu>
 PKG_LICENSE:=AGPL
