@@ -1,14 +1,14 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=maddy
-PKG_VERSION:=0.9.6
+PKG_VERSION:=0.9.8
 PKG_RELEASE:=1
 PKG_LICENSE:=GPL-3.0-or-later
 PKG_LICENSE_FILES:=COPYING
 
 PKG_SOURCE:=$(PKG_NAME)-v$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/foxcpp/maddy/tar.gz/v${PKG_VERSION}?
-PKG_HASH:=ebedac47f0831d6b8b9219dcacc2e052cb21786229c0cfb032d5bb5a2f3d1583
+PKG_HASH:=bcf655c79a3c1315b71efea8483d4c57f477b243b9e7457aa63f6d990d80962c
 
 PKG_MAINTAINER:=Romain Isnel <ri@frmg.eu>
 
